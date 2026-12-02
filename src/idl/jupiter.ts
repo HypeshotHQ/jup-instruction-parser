@@ -2965,6 +2965,21 @@ export type Jupiter = {
 							},
 						];
 					},
+					{ name: "ObsidianV2" },
+					{
+						name: "RiptideV2";
+						fields: [
+							{
+								name: "amountIsTokenA";
+								type: "bool";
+							},
+						];
+					},
+					{ name: "BinaryFiV4" },
+					{ name: "LendReferralDepositUnderlying" },
+					{ name: "LendReferralRedeemToUnderlying" },
+					{ name: "LendReferralDepositFToken" },
+					{ name: "LendReferralRedeemToFToken" },
 				];
 			};
 		},
@@ -6681,6 +6696,21 @@ export const IDL: Jupiter = {
 							},
 						],
 					},
+					{ name: "ObsidianV2" },
+					{
+						name: "RiptideV2",
+						fields: [
+							{
+								name: "amountIsTokenA",
+								type: "bool",
+							},
+						],
+					},
+					{ name: "BinaryFiV4" },
+					{ name: "LendReferralDepositUnderlying" },
+					{ name: "LendReferralRedeemToUnderlying" },
+					{ name: "LendReferralDepositFToken" },
+					{ name: "LendReferralRedeemToFToken" },
 				],
 			},
 		},

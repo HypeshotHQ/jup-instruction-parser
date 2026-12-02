@@ -1155,6 +1155,9 @@
         },
         {
           "name": "event_authority",
+          "docs": [
+            "Can be `program_authority` instead, to save a transaction account. Requires an `id` below 16."
+          ],
           "address": "D8cy77BBepLMngZx6ZukaTff5hCt1HrWyKk3Hnd9oitf"
         },
         {
@@ -1249,6 +1252,9 @@
         },
         {
           "name": "event_authority",
+          "docs": [
+            "Can be `program_authority` instead, to save a transaction account. Requires an `id` below 16."
+          ],
           "address": "D8cy77BBepLMngZx6ZukaTff5hCt1HrWyKk3Hnd9oitf"
         },
         {
@@ -1436,6 +1442,9 @@
         },
         {
           "name": "event_authority",
+          "docs": [
+            "Can be `program_authority` instead, to save a transaction account. Requires an `id` below 16."
+          ],
           "address": "D8cy77BBepLMngZx6ZukaTff5hCt1HrWyKk3Hnd9oitf"
         },
         {
@@ -3556,6 +3565,33 @@
                 "type": "bool"
               }
             ]
+          },
+          {
+            "name": "ObsidianV2"
+          },
+          {
+            "name": "RiptideV2",
+            "fields": [
+              {
+                "name": "amount_is_token_a",
+                "type": "bool"
+              }
+            ]
+          },
+          {
+            "name": "BinaryFiV4"
+          },
+          {
+            "name": "LendReferralDepositUnderlying"
+          },
+          {
+            "name": "LendReferralRedeemToUnderlying"
+          },
+          {
+            "name": "LendReferralDepositFToken"
+          },
+          {
+            "name": "LendReferralRedeemToFToken"
           }
         ]
       }
