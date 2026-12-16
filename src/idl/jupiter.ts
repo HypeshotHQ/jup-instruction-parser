@@ -2980,6 +2980,71 @@ export type Jupiter = {
 					{ name: "LendReferralRedeemToUnderlying" },
 					{ name: "LendReferralDepositFToken" },
 					{ name: "LendReferralRedeemToFToken" },
+					{ name: "RiseBuy" },
+					{ name: "RiseSell" },
+					{ name: "RiseLaunchBuy" },
+					{ name: "RiseLaunchSell" },
+					{
+						name: "SendfunLaunchpad";
+						fields: [
+							{
+								name: "isBuy";
+								type: "bool";
+							},
+						];
+					},
+					{
+						name: "SendfunDex";
+						fields: [
+							{
+								name: "isBuy";
+								type: "bool";
+							},
+						];
+					},
+					{
+						name: "HumidiFiRouterToken";
+						fields: [
+							{
+								name: "routerId";
+								type: "u32";
+							},
+							{
+								name: "generation";
+								type: "u32";
+							},
+							{
+								name: "minted";
+								type: "u64";
+							},
+							{
+								name: "ttl";
+								type: "u16";
+							},
+							{
+								name: "nonce";
+								type: "u64";
+							},
+							{
+								name: "flags";
+								type: "u8";
+							},
+							{
+								name: "token";
+								type: {
+									array: [
+										"u8",
+										32,
+									];
+								};
+							},
+							{
+								name: "isBaseToQuote";
+								type: "bool";
+							},
+						];
+					},
+					{ name: "ZeroFiSwapV4" },
 				];
 			};
 		},
@@ -3279,6 +3344,58 @@ export type Jupiter = {
 							},
 						];
 					},
+					{
+						name: "ScorchV2";
+						fields: [
+							{
+								name: "swapId";
+								type: "u128";
+							},
+						];
+					},
+					{
+						name: "HumidiFiRouterToken";
+						fields: [
+							{
+								name: "routerId";
+								type: "u32";
+							},
+							{
+								name: "generation";
+								type: "u32";
+							},
+							{
+								name: "minted";
+								type: "u64";
+							},
+							{
+								name: "ttl";
+								type: "u16";
+							},
+							{
+								name: "nonce";
+								type: "u64";
+							},
+							{
+								name: "flags";
+								type: "u8";
+							},
+							{
+								name: "token";
+								type: {
+									array: [
+										"u8",
+										32,
+									];
+								};
+							},
+							{
+								name: "isBaseToQuote";
+								type: "bool";
+							},
+						];
+					},
+					{ name: "ZeroFiSwapV4" },
 				];
 			};
 		},
@@ -3465,6 +3582,22 @@ export type Jupiter = {
 					{
 						name: "errorCode";
 						type: "u64";
+					},
+				];
+			};
+		},
+		{
+			name: "HopSlippage";
+			type: {
+				kind: "struct";
+				fields: [
+					{
+						name: "quotedOutAmount";
+						type: "u64";
+					},
+					{
+						name: "slippageBps";
+						type: "u16";
 					},
 				];
 			};
@@ -6711,6 +6844,71 @@ export const IDL: Jupiter = {
 					{ name: "LendReferralRedeemToUnderlying" },
 					{ name: "LendReferralDepositFToken" },
 					{ name: "LendReferralRedeemToFToken" },
+					{ name: "RiseBuy" },
+					{ name: "RiseSell" },
+					{ name: "RiseLaunchBuy" },
+					{ name: "RiseLaunchSell" },
+					{
+						name: "SendfunLaunchpad",
+						fields: [
+							{
+								name: "isBuy",
+								type: "bool",
+							},
+						],
+					},
+					{
+						name: "SendfunDex",
+						fields: [
+							{
+								name: "isBuy",
+								type: "bool",
+							},
+						],
+					},
+					{
+						name: "HumidiFiRouterToken",
+						fields: [
+							{
+								name: "routerId",
+								type: "u32",
+							},
+							{
+								name: "generation",
+								type: "u32",
+							},
+							{
+								name: "minted",
+								type: "u64",
+							},
+							{
+								name: "ttl",
+								type: "u16",
+							},
+							{
+								name: "nonce",
+								type: "u64",
+							},
+							{
+								name: "flags",
+								type: "u8",
+							},
+							{
+								name: "token",
+								type: {
+									array: [
+										"u8",
+										32,
+									],
+								},
+							},
+							{
+								name: "isBaseToQuote",
+								type: "bool",
+							},
+						],
+					},
+					{ name: "ZeroFiSwapV4" },
 				],
 			},
 		},
@@ -7010,6 +7208,58 @@ export const IDL: Jupiter = {
 							},
 						],
 					},
+					{
+						name: "ScorchV2",
+						fields: [
+							{
+								name: "swapId",
+								type: "u128",
+							},
+						],
+					},
+					{
+						name: "HumidiFiRouterToken",
+						fields: [
+							{
+								name: "routerId",
+								type: "u32",
+							},
+							{
+								name: "generation",
+								type: "u32",
+							},
+							{
+								name: "minted",
+								type: "u64",
+							},
+							{
+								name: "ttl",
+								type: "u16",
+							},
+							{
+								name: "nonce",
+								type: "u64",
+							},
+							{
+								name: "flags",
+								type: "u8",
+							},
+							{
+								name: "token",
+								type: {
+									array: [
+										"u8",
+										32,
+									],
+								},
+							},
+							{
+								name: "isBaseToQuote",
+								type: "bool",
+							},
+						],
+					},
+					{ name: "ZeroFiSwapV4" },
 				],
 			},
 		},
@@ -7196,6 +7446,22 @@ export const IDL: Jupiter = {
 					{
 						name: "errorCode",
 						type: "u64",
+					},
+				],
+			},
+		},
+		{
+			name: "HopSlippage",
+			type: {
+				kind: "struct",
+				fields: [
+					{
+						name: "quotedOutAmount",
+						type: "u64",
+					},
+					{
+						name: "slippageBps",
+						type: "u16",
 					},
 				],
 			},
