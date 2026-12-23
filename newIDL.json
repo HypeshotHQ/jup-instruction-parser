@@ -3667,6 +3667,15 @@
           },
           {
             "name": "ZeroFiSwapV4"
+          },
+          {
+            "name": "Magpi",
+            "fields": [
+              {
+                "name": "buy_base",
+                "type": "bool"
+              }
+            ]
           }
         ]
       }
@@ -4046,6 +4055,19 @@
           },
           {
             "name": "ZeroFiSwapV4"
+          },
+          {
+            "name": "Manifest",
+            "fields": [
+              {
+                "name": "side",
+                "type": {
+                  "defined": {
+                    "name": "Side"
+                  }
+                }
+              }
+            ]
           }
         ]
       }

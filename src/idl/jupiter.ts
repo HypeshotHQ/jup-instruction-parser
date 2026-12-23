@@ -3045,6 +3045,15 @@ export type Jupiter = {
 						];
 					},
 					{ name: "ZeroFiSwapV4" },
+					{
+						name: "Magpi";
+						fields: [
+							{
+								name: "buyBase";
+								type: "bool";
+							},
+						];
+					},
 				];
 			};
 		},
@@ -3396,6 +3405,17 @@ export type Jupiter = {
 						];
 					},
 					{ name: "ZeroFiSwapV4" },
+					{
+						name: "Manifest";
+						fields: [
+							{
+								name: "side";
+								type: {
+									defined: "Side";
+								};
+							},
+						];
+					},
 				];
 			};
 		},
@@ -6909,6 +6929,15 @@ export const IDL: Jupiter = {
 						],
 					},
 					{ name: "ZeroFiSwapV4" },
+					{
+						name: "Magpi",
+						fields: [
+							{
+								name: "buyBase",
+								type: "bool",
+							},
+						],
+					},
 				],
 			},
 		},
@@ -7260,6 +7289,17 @@ export const IDL: Jupiter = {
 						],
 					},
 					{ name: "ZeroFiSwapV4" },
+					{
+						name: "Manifest",
+						fields: [
+							{
+								name: "side",
+								type: {
+									defined: "Side",
+								},
+							},
+						],
+					},
 				],
 			},
 		},
